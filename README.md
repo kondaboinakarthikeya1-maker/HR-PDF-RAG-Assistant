@@ -116,6 +116,11 @@ The application will open in your browser.
 5. Enter your question in the chat box.
 6. Read the generated answer and its source page references.
 
+
+## Application Screenshot
+
+![HR PDF RAG Assistant](screenshots/hr-pdf-assistant.jpeg)
+
 ## Important Notes
 
 - The application is designed to answer questions using the uploaded document context.
